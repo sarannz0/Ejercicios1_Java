@@ -6,7 +6,7 @@ public class Student extends Person{
     private int grade;
 
     public void study() {
-        System.out.println("Un estudiante estudiando...");
+        System.out.println("Un estudiante estudiando..." + grade);
     }
 
 }

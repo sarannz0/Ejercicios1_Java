@@ -2,17 +2,19 @@ package com.ejercicios1;
 
 import com.ejercicios1.uno.Car;
 import com.ejercicios1.dos.Student;
+import com.ejercicios1.ocho.SavingsAccount;
+import com.ejercicios1.seis.Bird;
+import com.ejercicios1.seis.Eagle;
+import com.ejercicios1.siete.Phone;
+import com.ejercicios1.tres.Animal;
 import com.ejercicios1.tres.Cat;
 import com.ejercicios1.tres.Dog;
 import com.ejercicios1.cuatro.*;
+import com.ejercicios1.cinco.*;
+import com.ejercicios1.nueve.*;
 
-// 6. Crea una clase Bird con el método fly(). Luego crea Eagle que sobrescriba fly() pero también llame al método original con super.fly().
 
-// 7. Haz una clase Device con un constructor que imprima “Device created”. Luego crea Phone que herede de Device y en su constructor imprima “Phone ready”.
-
-// 8. Account tiene un saldo y métodos para deposit() y withdraw(). SavingsAccount hereda y agrega un método addInterest().
-
-// 9. Crea una clase Vehicle y tres subclases: Car, Bike y Truck, cada una con un método describe() sobrescrito.
+import java.util.ArrayList;
 
 // 10. Crea un ArrayList<Animal> que contenga instancias de Dog, Cat y Bird. Recorre la lista y llama a makeSound().
 
@@ -28,6 +30,8 @@ public class Main {
         main3(args);
         main4(args);
         main5(args);
+        main6(args);
+        main7(args);
     }
 
     public static void main2(String[] args) {
@@ -52,7 +56,58 @@ public class Main {
     }
 
     public static void main5(String[] args) {
+      Circle circulo = new Circle(6);
+        Rectangle rectangulo = new Rectangle(4, 2);        
+
+    }
+
+
+        public static void main6(String[] args) {
+            Eagle aguila = new Eagle();
+            aguila.fly();
+
+    }
+
+        public static void main7(String[] args) {
+            Phone celular = new Phone();
+
+
+    }
+
+    public static void main8(String[] args) {
+
+        SavingsAccount cuenta = new SavingsAccount(1000, 0.05);
+
+        cuenta.deposit(300);
+        cuenta.withdraw(100);
+        cuenta.addInterest();
+
+        System.out.println("Saldo final: " + cuenta.getBalance());
+    }
+
+
+  
+    public static void main9(String[] args) {
         
+        Vehicle v2 = new Bike();
+        Vehicle v3 = new Truck();
+
+        v2.describe();
+        v3.describe();
+    }
+
+
+
+        public static void main10(String[] args) {
+            ArrayList<Animal> animales = new ArrayList<>();
+            animales.add(new Dog());
+            animales.add(new Cat());
+
+            for (Animal a : animales) {
+                a.makeSound();
+            }
+
+
 
     }
 
